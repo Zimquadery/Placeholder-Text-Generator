@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+Allow: /*.html
+Allow: /data/
+Allow: /sitemap.xml
+Disallow:
+
+# Specific crawl delays to be respectful
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://dummytext.pages.dev/sitemap.xml
+
+# Block bad bots
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /

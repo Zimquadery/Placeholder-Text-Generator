@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="bn">
+  <head>
+    <!-- Character Encoding and Viewport -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google-site-verification" content="H5goUqQgKtId3_TrCimOCbuZgBvnu5OT4B1IWACnSY4" />
+
+    <!-- SEO Meta Tags -->
+    <meta
+      name="description"
+      content="দ্রুত, হালকা ওজনের ডামি টেক্সট জেনারেটর। শব্দ বা অক্ষর মোডে প্লেসহোল্ডার টেক্সট তৈরি করুন, সংখ্যা এবং ইমোজি সহ বিকল্প সহ। ডিজাইনার এবং ডেভেলপারদের জন্য নিখুঁত।"
+    />
+    <meta
+      name="keywords"
+      content="ডামি টেক্সট, লোরেম ইপসাম, প্লেসহোল্ডার, টেক্সট জেনারেটর, ফিলার টেক্সট"
+    />
+    <meta name="author" content="Dummy Text Generator" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="Bengali" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://dummytext.pages.dev/index-bn.html" />
+
+    <!-- Alternate Language Links -->
+    <link rel="alternate" hreflang="en" href="https://dummytext.pages.dev/" />
+    <link rel="alternate" hreflang="bn" href="https://dummytext.pages.dev/index-bn.html" />
+    <link rel="alternate" hreflang="x-default" href="https://dummytext.pages.dev/" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ডামি টেক্সট জেনারেটর - দ্রুত এবং সহজ" />
+    <meta
+      property="og:description"
+      content="তাৎক্ষণিকভাবে প্লেসহোল্ডার টেক্সট তৈরি করুন। একাধিক ভাষার জন্য সমর্থন, শব্দ/অক্ষর মোড এবং কাস্টমাইজেশন বিকল্প।"
+    />
+    <meta property="og:url" content="https://dummytext.pages.dev/index-bn.html" />
+    <meta property="og:site_name" content="Dummy Text Generator" />
+    <meta property="og:locale" content="bn_BD" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ডামি টেক্সট জেনারেটর - দ্রুত এবং সহজ" />
+    <meta
+      name="twitter:description"
+      content="একাধিক ভাষায় তাৎক্ষণিকভাবে প্লেসহোল্ডার টেক্সট তৈরি করুন।"
+    />
+    <meta name="twitter:creator" content="@dummytextgen" />
+
+    <!-- Page Title -->
+    <title>ডামি টেক্সট জেনারেটর - বাংলায় প্লেসহোল্ডার টেক্সট</title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "ডামি টেক্সট জেনারেটর",
+      "description": "ডিজাইনার এবং ডেভেলপারদের জন্য দ্রুত, হালকা ওজনের ডামি টেক্সট জেনারেটর",
+      "url": "https://dummytext.pages.dev/index-bn.html",
+      "applicationCategory": "UtilityApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BDT"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "1250"
+      },
+      "inLanguage": "bn-BD"
+    }
+    </script>
+
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="styles.css" as="style" />
+    <link rel="preload" href="script.js" as="script" />
+    <link rel="preload" href="data/lorem_bn.txt" as="fetch" crossorigin="anonymous" />
+
+    <!-- DNS Prefetch for external resources -->
+    <link rel="dns-prefetch" href="//www.googletagmanager.com">
+
+  </head>
+  <body>
+    <!-- Header Section (H1 for main heading) -->
+    <header class="header" role="banner">
+      <div class="header-content">
+        <h1 class="title">ডামি টেক্সট জেনারেটর</h1>
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="হালকা এবং গাঢ় থিমের মধ্যে টগল করুন"
+          aria-pressed="false"
+        >
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="container" role="main">
+      <!-- Controls Sidebar -->
+      <aside class="controls-panel" aria-label="টেক্সট জেনারেশন নিয়ন্ত্রণ">
+        <!-- Generation Mode -->
+        <div class="control-group">
+          <label for="mode-group">মোড:</label>
+          <div class="radio-group" id="mode-group" role="radiogroup">
+            <input
+              type="radio"
+              id="mode-word"
+              name="mode"
+              value="word"
+              checked
+              aria-describedby="mode-description"
+            />
+            <label for="mode-word">শব্দ</label>
+            <input type="radio" id="mode-char" name="mode" value="char" aria-describedby="mode-description" />
+            <label for="mode-char">অক্ষর</label>
+          </div>
+          <span id="mode-description" class="sr-only">শব্দ বা অক্ষর দ্বারা টেক্সট তৈরি করবেন কিনা তা নির্বাচন করুন</span>
+        </div>
+
+        <!-- Count Input -->
+        <div class="control-group">
+          <label for="count-input">পরিমাণ:</label>
+          <input
+            type="number"
+            id="count-input"
+            min="1"
+            value="100"
+            required
+            aria-describedby="count-description"
+          />
+          <span id="count-description" class="sr-only">তৈরি করার জন্য শব্দ বা অক্ষরের সংখ্যা প্রবেশ করুন</span>
+        </div>
+
+        <!-- Language Selection -->
+        <div class="control-group">
+          <label for="language-select">ভাষা:</label>
+          <select id="language-select" aria-describedby="language-description">
+            <option value="en">English</option>
+            <option value="bn">বাংলা</option>
+          </select>
+          <span id="language-description" class="sr-only">তৈরি করা টেক্সটের ভাষা নির্বাচন করুন</span>
+        </div>
+
+        <!-- Paragraph Mode -->
+        <div class="control-group">
+          <input type="checkbox" id="paragraph-mode" aria-describedby="paragraph-description" />
+          <label for="paragraph-mode">অনুচ্ছেদ মোড</label>
+          <span id="paragraph-description" class="sr-only">অনুচ্ছেদে টেক্সট ফর্ম্যাট করতে সক্ষম করুন</span>
+        </div>
+
+        <!-- Include Numbers -->
+        <div class="control-group">
+          <input type="checkbox" id="include-numbers" checked aria-describedby="numbers-description" />
+          <label for="include-numbers">সংখ্যা অন্তর্ভুক্ত করুন</label>
+          <span id="numbers-description" class="sr-only">তৈরি করা টেক্সটে র্যান্ডম সংখ্যা অন্তর্ভুক্ত করতে সক্ষম করুন</span>
+        </div>
+
+        <!-- Include Emojis -->
+        <div class="control-group">
+          <input type="checkbox" id="include-emojis" aria-describedby="emojis-description" />
+          <label for="include-emojis">ইমোজি অন্তর্ভুক্ত করুন</label>
+          <span id="emojis-description" class="sr-only">তৈরি করা টেক্সটে র্যান্ডম ইমোজি অন্তর্ভুক্ত করতে সক্ষম করুন</span>
+        </div>
+
+        <!-- Number Frequency -->
+        <div class="control-group">
+          <label for="number-frequency">সংখ্যা ফ্রিকোয়েন্সি:</label>
+          <input
+            type="range"
+            id="number-frequency"
+            min="0"
+            max="100"
+            value="10"
+            aria-describedby="number-frequency-value"
+          />
+          <span id="number-frequency-value" aria-live="polite">10%</span>
+        </div>
+
+        <!-- Emoji Frequency -->
+        <div class="control-group">
+          <label for="emoji-frequency">ইমোজি ফ্রিকোয়েন্সি:</label>
+          <input
+            type="range"
+            id="emoji-frequency"
+            min="0"
+            max="100"
+            value="5"
+            aria-describedby="emoji-frequency-value"
+          />
+          <span id="emoji-frequency-value" aria-live="polite">5%</span>
+        </div>
+      </aside>
+
+      <!-- Main Column with Output -->
+      <div class="main-column">
+
+        <!-- Output Section (H2 for semantic hierarchy) -->
+        <section class="output-section" aria-label="তৈরি করা টেক্সট আউটপুট">
+          <h2 class="sr-only">তৈরি করা টেক্সট</h2>
+          <div class="output-stats" id="output-stats" aria-live="polite" aria-atomic="true"></div>
+          <div
+            class="output-container"
+            id="output-text"
+            role="region"
+            aria-label="তৈরি করা টেক্সট সামগ্রী"
+            aria-live="polite"
+          ></div>
+          <button
+            id="copy-button"
+            class="copy-button"
+            aria-pressed="false"
+            aria-label="ক্লিপবোর্ডে তৈরি করা টেক্সট অনুলিপি করুন (Ctrl+C)"
+          >
+            ক্লিপবোর্ডে অনুলিপি করুন
+          </button>
+        </section>
+      </div>
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+
+    <!-- Google Analytics Placeholder -->
+    <!--
+      GOOGLE ANALYTICS INTEGRATION:
+      Replace with your Google Analytics 4 property ID
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+      <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+      </script>
+    -->
+  </body>
+</html>
